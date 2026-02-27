@@ -1,0 +1,229 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-multi-page-react-frontend-with-a-consistent-blue-and-white-color-theme-clean-modern-typography-and-fully-responsive-mobile-friendly-layout-apply-a-professional-blue-1e40af-primary-dbeafe-light-white-backgrounds-and-white-color-system-consistently-across-all-pages-and-components",
+      "featureTitle": "Create a multi-page React frontend with a consistent blue and white color theme, clean modern typography, and fully responsive mobile-friendly layout. Apply a professional blue (#1E40AF primary, #DBEAFE light, white backgrounds) and white color system consistently across all pages and components.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-home-page-with-1-a-hero-section-featuring-the-institute-name-tech-wise-computer-institute-a-tagline-and-an-admission-open-banner-2-a-highlights-bar-with-icons-for-100-practical-training-experienced-faculty-and-affordable-fees-3-two-cta-buttons-enroll-now-and-contact-us",
+      "featureTitle": "Build the Home page with: (1) a Hero section featuring the institute name 'Tech Wise Computer Institute', a tagline, and an 'Admission Open' banner; (2) a highlights bar with icons for '100% Practical Training', 'Experienced Faculty', and 'Affordable Fees'; (3) two CTA buttons: 'Enroll Now' and 'Contact Us'.",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-about-us-page-with-three-sections-1-an-institute-introduction-paragraph-2-mission-vision-statements-3-an-iso-government-registered-credibility-badge-section-with-supporting-text",
+      "featureTitle": "Build the About Us page with three sections: (1) an institute introduction paragraph; (2) Mission & Vision statements; (3) an ISO Government Registered credibility badge/section with supporting text.",
+      "files": [
+        "frontend/src/pages/About.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-courses-offered-page-displaying-course-cards-for-dca-adca-tally-prime-with-gst-advance-excel-data-entry-hindi-english-typing-and-ai-tools-course-each-card-should-include-a-relevant-icon-course-name-and-a-brief-description",
+      "featureTitle": "Build the Courses Offered page displaying course cards for: DCA, ADCA, Tally Prime with GST, Advance Excel, Data Entry, Hindi & English Typing, and AI Tools Course. Each card should include a relevant icon, course name, and a brief description.",
+      "files": [
+        "frontend/src/pages/Courses.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-admissions-page-with-1-a-prominent-admission-open-2026-banner-2-a-20-discount-offer-highlight-section-3-a-step-by-step-simple-admission-process-e-g-step-1-fill-form-step-2-submit-documents-step-3-pay-fees-step-4-start-learning",
+      "featureTitle": "Build the Admissions page with: (1) a prominent 'Admission Open 2026' banner; (2) a '20% Discount Offer' highlight section; (3) a step-by-step simple admission process (e.g., Step 1: Fill Form, Step 2: Submit Documents, Step 3: Pay Fees, Step 4: Start Learning).",
+      "files": [
+        "frontend/src/pages/Admissions.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-gallery-page-displaying-a-grid-of-placeholder-images-for-classroom-photos-and-students-learning-use-the-generated-gallery-images-as-static-assets-from-frontend-public-assets-generated",
+      "featureTitle": "Build the Gallery page displaying a grid of placeholder images for classroom photos and students learning. Use the generated gallery images as static assets from frontend/public/assets/generated.",
+      "files": [
+        "frontend/src/pages/Gallery.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-contact-page-with-1-institute-address-urdu-mohalla-sherghati-2-phone-number-6200084758-displayed-with-a-click-to-call-link-3-a-google-map-embed-for-sherghati-4-a-contact-form-with-fields-for-name-phone-email-course-interested-in-and-message",
+      "featureTitle": "Build the Contact page with: (1) institute address 'Urdu Mohalla, Sherghati'; (2) phone number '6200084758' displayed with a click-to-call link; (3) a Google Map embed for Sherghati; (4) a contact form with fields for Name, Phone, Email, Course Interested In, and Message.",
+      "files": [
+        "frontend/src/pages/Contact.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-floating-whatsapp-chat-button-fixed-to-the-bottom-right-of-every-page-clicking-it-should-open-whatsapp-with-phone-number-6200084758",
+      "featureTitle": "Add a floating WhatsApp chat button fixed to the bottom-right of every page. Clicking it should open WhatsApp with phone number 6200084758.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/WhatsAppButton.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-student-testimonials-section-on-the-home-page-with-at-least-4-student-testimonial-cards-each-showing-a-student-name-course-enrolled-star-rating-and-testimonial-quote",
+      "featureTitle": "Add a Student Testimonials section on the Home page with at least 4 student testimonial cards, each showing a student name, course enrolled, star rating, and testimonial quote.",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-an-faq-section-on-the-home-page-or-a-dedicated-section-with-at-least-6-common-questions-and-answers-using-an-accordion-expandable-pattern-questions-should-cover-topics-like-admission-process-fees-course-duration-and-certification",
+      "featureTitle": "Add an FAQ section (on the Home page or a dedicated section) with at least 6 common questions and answers, using an accordion/expandable pattern. Questions should cover topics like admission process, fees, course duration, and certification.",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-site-wide-navigation-bar-with-links-to-all-pages-home-about-us-courses-admissions-gallery-contact-include-the-institute-logo-name-add-a-footer-with-contact-info-quick-links-and-a-copyright-notice-for-tech-wise-computer-institute",
+      "featureTitle": "Add a site-wide navigation bar with links to all pages: Home, About Us, Courses, Admissions, Gallery, Contact. Include the institute logo/name. Add a footer with contact info, quick links, and a copyright notice for 'Tech Wise Computer Institute'.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Navbar.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Tech Wise Computer Institute – Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Establish a consistent blue and white color theme with responsive mobile-friendly layout across all pages",
+      "acceptanceCriteria": [
+        "All pages use the blue and white color palette consistently",
+        "Layout is fully responsive and usable on mobile, tablet, and desktop",
+        "Typography is clean and professional throughout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define CSS custom properties for the blue and white color system: primary blue (#1E40AF), light blue (#DBEAFE), white backgrounds. Set up base typography styles with clean modern font stacks. Apply responsive breakpoints and mobile-first design patterns."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme to include custom blue color palette (primary: #1E40AF, light: #DBEAFE). Configure responsive breakpoints for mobile, tablet, and desktop. Set up typography plugin with professional font families."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build the Home page with hero section, highlights bar, and CTA buttons",
+      "acceptanceCriteria": [
+        "Hero section displays institute name, tagline, and admission open banner prominently",
+        "'Enroll Now' and 'Contact Us' buttons are visible and navigate correctly",
+        "Highlights section shows icons and text for the three key selling points"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create the Home page component with: (1) Hero section using the generated hero banner image from frontend/public/assets/generated/hero-banner.dim_1440x600.png, displaying 'Tech Wise Computer Institute' as the main heading, a professional tagline, and a prominent 'Admission Open' banner; (2) Highlights section with three cards/icons showcasing '100% Practical Training', 'Experienced Faculty', and 'Affordable Fees'; (3) Two prominent CTA buttons 'Enroll Now' (linking to /admissions) and 'Contact Us' (linking to /contact). Apply the blue and white color theme consistently. Ensure full mobile responsiveness."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build the About Us page with introduction, mission & vision, and ISO credibility sections",
+      "acceptanceCriteria": [
+        "About Us page has clearly separated sections for introduction, mission & vision, and ISO credibility",
+        "ISO registration is visually emphasized with a badge or icon"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "create",
+          "description": "Create the About Us page component with three distinct sections: (1) Institute introduction paragraph describing Tech Wise Computer Institute's background and purpose; (2) Mission & Vision statements displayed in separate styled cards or sections; (3) ISO Government Registered credibility section featuring the generated badge from frontend/public/assets/generated/iso-badge.dim_256x256.png with supporting text emphasizing official registration and credibility. Use the blue and white theme and ensure responsive layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build the Courses Offered page with course cards for all 7 courses",
+      "acceptanceCriteria": [
+        "All 7 courses are displayed as individual cards",
+        "Each card has an icon, course name, and a short description",
+        "Card grid is responsive (stacks on mobile)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Courses.tsx",
+          "operation": "create",
+          "description": "Create the Courses Offered page displaying a responsive grid of 7 course cards: DCA, ADCA, Tally Prime with GST, Advance Excel, Data Entry, Hindi & English Typing, and AI Tools Course. Each card includes a relevant icon (using lucide-react or similar), course name as heading, and a brief 2-3 sentence description of the course content and benefits. Implement a responsive grid that displays 3 columns on desktop, 2 on tablet, and stacks to 1 column on mobile. Apply consistent blue and white styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build the Admissions page with banner, discount offer, and admission process steps",
+      "acceptanceCriteria": [
+        "Admission Open 2026 banner is visually prominent",
+        "20% discount offer is clearly communicated",
+        "Admission process steps are shown in an ordered visual format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Admissions.tsx",
+          "operation": "create",
+          "description": "Create the Admissions page with: (1) A prominent hero-style 'Admission Open 2026' banner at the top with eye-catching styling using the blue color palette; (2) A highlighted '20% Discount Offer' section with promotional styling; (3) A step-by-step admission process displayed as numbered cards or timeline: Step 1: Fill Form, Step 2: Submit Documents, Step 3: Pay Fees, Step 4: Start Learning. Each step should have an icon and brief description. Ensure mobile-responsive layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build the Gallery page with image grid using generated classroom and student learning images",
+      "acceptanceCriteria": [
+        "Gallery page shows a responsive image grid",
+        "Images are categorized or labeled (Classroom, Students Learning)",
+        "Grid adapts to mobile (2 columns) and desktop (3-4 columns)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Gallery.tsx",
+          "operation": "create",
+          "description": "Create the Gallery page displaying a responsive image grid. Use the generated images as static assets: frontend/public/assets/generated/gallery-classroom-1.dim_800x600.png, frontend/public/assets/generated/gallery-students-1.dim_800x600.png, and frontend/public/assets/generated/gallery-classroom-2.dim_800x600.png. Organize images with category labels (Classroom Photos, Students Learning). Implement a responsive grid layout: 4 columns on large desktop, 3 on desktop, 2 on tablet, and 1-2 on mobile. Consider adding a lightbox or modal view for enlarged images. Apply consistent styling with the blue and white theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Build the Contact page with address, phone, map embed, and contact form",
+      "acceptanceCriteria": [
+        "Address and phone are clearly displayed",
+        "Phone number is a clickable tel: link",
+        "Google Map iframe is embedded for Sherghati location",
+        "Contact form has all required fields and a submit button"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create the Contact page with: (1) Institute contact information section displaying address 'Urdu Mohalla, Sherghati' and phone number '6200084758' as a clickable tel:+916200084758 link; (2) Google Maps iframe embed for Sherghati location (search 'Sherghati' or use coordinates if available); (3) A contact form with fields: Name (text input), Phone (tel input), Email (email input), Course Interested In (dropdown select with all 7 courses), and Message (textarea). Include a submit button that calls the backend submitContactForm method via the useActor hook. Display success/error feedback after submission. Ensure form validation and mobile-responsive layout with the blue and white theme."
+        },
+        {
+          "path": "frontend/src/hooks/useSubmitContactForm.ts",
+          "operation": "create",
+          "description": "Create a custom React hook that wraps the backend submitContactForm mutation. Use useMutation from @tanstack/react-query to handle form submission. Accept form data (name, phone, email, course, message) as parameters and call actor.submitContactForm(). Return mutation status, error, and success states for UI feedback. Handle loading states and error messages appropriately."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add a floating WhatsApp chat button fixed to the bottom-right on all pages",
+      "acceptanceCriteria": [
+        "WhatsApp button is visible on all pages, fixed bottom-right",
+        "Clicking opens wa.me/916200084758 in a new tab",
+        "Button uses the WhatsApp green color and icon"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhatsAppButton.tsx",
+          "operation": "create",
+          "description": "Create a floating WhatsApp button component positioned fixed to the bottom-right corner of the viewport. Use WhatsApp green color (#25D366) for the button background. Include a WhatsApp icon (from lucide-react or as an SVG). On click, open https://wa.me/916200084758 in a new browser tab. Add appropriate z-index to ensure it floats above other content. Include hover and active states for better UX. Make it responsive and ensure it doesn't overlap important UI elements on mobile."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the WhatsAppButton component at the root level so it appears on all pages. Position it outside the main routing structure to ensure it's always visible regardless of the current route."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add a Student Testimonials section on the Home page with 4 testimonial cards",
+      "acceptanceCriteria": [
+        "At least 4 testimonial cards are displayed",
+        "Each card shows student name, course, star rating, and quote",
+        "Section is responsive and visually appealing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add a Student Testimonials section to the Home page below the highlights section. Create at least 4 testimonial cards, each displaying: student name, course enrolled (from the 7 available courses), a 5-star rating visualization, and a testimonial quote (2-3 sentences about their experience at Tech Wise). Use a responsive card grid layout (2 columns on desktop, 1 on mobile). Apply consistent blue and white styling with attractive card borders or shadows."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Add an FAQ section with accordion pattern containing 6 common questions and answers",
+      "acceptanceCriteria": [
+        "At least 6 FAQ items are present",
+        "Each FAQ uses an accordion (click to expand/collapse) interaction",
+        "Questions cover admission, fees, duration, and certification topics"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add an FAQ section to the Home page below the testimonials. Implement an accordion component (using shadcn/ui Accordion or a custom implementation) with at least 6 FAQ items covering topics: admission process, fee structure, course duration, certification details, practical training specifics, and placement/job support. Each FAQ item should expand/collapse on click. Style consistently with the blue and white theme. Ensure mobile-friendly interaction."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add site-wide navigation bar and footer with links to all pages",
+      "acceptanceCriteria": [
+        "Navbar is present on all pages with links to all sections/pages",
+        "Navbar collapses to a hamburger menu on mobile",
+        "Footer includes address, phone, quick links, and copyright"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "create",
+          "description": "Create a responsive navigation bar component with: (1) Institute logo/name 'Tech Wise Computer Institute' using the generated logo from frontend/public/assets/generated/logo.dim_256x256.png on the left; (2) Navigation links to: Home (/), About Us (/about), Courses (/courses), Admissions (/admissions), Gallery (/gallery), Contact (/contact); (3) Mobile-responsive hamburger menu that collapses navigation links on screens smaller than tablet size. Use the blue and white color scheme. Make the navbar sticky or fixed at the top. Highlight the active route link."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create a footer component with three sections: (1) Contact Information - address 'Urdu Mohalla, Sherghati' and phone '6200084758' as clickable tel: link; (2) Quick Links - links to all main pages (Home, About, Courses, Admissions, Gallery, Contact); (3) Copyright notice: '© 2026 Tech Wise Computer Institute. All rights reserved.' Use the blue and white color scheme with a subtle background. Ensure responsive layout that stacks sections vertically on mobile."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and integrate the Navbar and Footer components into the main App layout. Wrap the router/page content with Navbar at the top and Footer at the bottom so they appear on all pages. Set up React Router routes for all pages: / (Home), /about (About), /courses (Courses), /admissions (Admissions), /gallery (Gallery), /contact (Contact). Ensure the layout structure supports the fixed/sticky navbar if implemented."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-27T10:44:39.832Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 12,
+    "implemented": 11,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a multi-page React frontend with a consistent blue and white color theme, clean modern typography, and fully responsive mobile-friendly layout. Apply a professional blue (#1E40AF primary, #DBEAFE light, white backgrounds) and white color system consistently across all pages and components.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ]
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Add an FAQ section (on the Home page or a dedicated section) with at least 6 common questions and answers, using an accordion/expandable pattern. Questions should cover topics like admission process, fees, course duration, and certification.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Add a site-wide navigation bar with links to all pages: Home, About Us, Courses, Admissions, Gallery, Contact. Include the institute logo/name. Add a footer with contact info, quick links, and a copyright notice for 'Tech Wise Computer Institute'.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Implement a Motoko backend actor to store and retrieve contact form submissions, including fields: name, phone, email, course, message, and timestamp.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Build the Home page with: (1) a Hero section featuring the institute name 'Tech Wise Computer Institute', a tagline, and an 'Admission Open' banner; (2) a highlights bar with icons for '100% Practical Training', 'Experienced Faculty', and 'Affordable Fees'; (3) two CTA buttons: 'Enroll Now' and 'Contact Us'.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Build the About Us page with three sections: (1) an institute introduction paragraph; (2) Mission & Vision statements; (3) an ISO Government Registered credibility badge/section with supporting text.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/About.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/About.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Build the Courses Offered page displaying course cards for: DCA, ADCA, Tally Prime with GST, Advance Excel, Data Entry, Hindi & English Typing, and AI Tools Course. Each card should include a relevant icon, course name, and a brief description.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Courses.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Courses.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Build the Admissions page with: (1) a prominent 'Admission Open 2026' banner; (2) a '20% Discount Offer' highlight section; (3) a step-by-step simple admission process (e.g., Step 1: Fill Form, Step 2: Submit Documents, Step 3: Pay Fees, Step 4: Start Learning).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Admissions.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Admissions.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Build the Gallery page displaying a grid of placeholder images for classroom photos and students learning. Use the generated gallery images as static assets from frontend/public/assets/generated.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Gallery.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Gallery.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Build the Contact page with: (1) institute address 'Urdu Mohalla, Sherghati'; (2) phone number '6200084758' displayed with a click-to-call link; (3) a Google Map embed for Sherghati; (4) a contact form with fields for Name, Phone, Email, Course Interested In, and Message.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Contact.tsx",
+          "frontend/src/hooks/useSubmitContactForm.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Contact.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Add a floating WhatsApp chat button fixed to the bottom-right of every page. Clicking it should open WhatsApp with phone number 6200084758.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhatsAppButton.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhatsAppButton.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Add a Student Testimonials section on the Home page with at least 4 student testimonial cards, each showing a student name, course enrolled, star rating, and testimonial quote.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/authorization/MixinAuthorization.mo",
+    "backend/authorization/access-control.mo",
+    "backend/blob-storage/Mixin.mo",
+    "backend/blob-storage/Storage.mo",
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/gallery-classroom-1.dim_800x600.png",
+    "frontend/public/assets/generated/gallery-classroom-2.dim_800x600.png",
+    "frontend/public/assets/generated/gallery-students-1.dim_800x600.png",
+    "frontend/public/assets/generated/hero-banner.dim_1440x600.png",
+    "frontend/public/assets/generated/iso-badge.dim_256x256.png",
+    "frontend/public/assets/generated/logo.dim_256x256.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Navbar.tsx",
+    "frontend/src/components/WhatsAppButton.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/About.tsx",
+    "frontend/src/pages/Admissions.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/Courses.tsx",
+    "frontend/src/pages/Gallery.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

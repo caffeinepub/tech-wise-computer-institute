@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH blue-and-white color system, custom CSS variables for brand colors, Google Fonts import for Inter and Poppins, and utility classes for hero gradients, section gradients, and card hover effects.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom brand color palette (brand-deep, brand-mid, brand-light, brand-pale), Poppins/Inter font families, custom shadows, and animation keyframes for the blue-and-white theme.",
+  "frontend/src/App.tsx": "Main app component with TanStack Router setup, Layout component wrapping Navbar/Footer/WhatsAppButton, and routes for all 6 pages (Home, About, Courses, Admissions, Gallery, Contact).",
+  "frontend/src/components/Navbar.tsx": "Sticky responsive navigation bar with institute logo, desktop nav links, mobile hamburger menu, active route highlighting, and an \"Enroll Now\" CTA button.",
+  "frontend/src/components/Footer.tsx": "Multi-column footer with brand info, quick links, course list, contact details, copyright notice, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/WhatsAppButton.tsx": "Fixed floating WhatsApp chat button in the bottom-right corner with WhatsApp green color, SVG icon, and link to wa.me/916200084758.",
+  "frontend/src/hooks/useQueries.ts": "React Query mutation hook for submitting contact forms to the backend via the actor's submitContactForm method.",
+  "frontend/src/pages/Home.tsx": "Home page with hero section (banner image, tagline, admission open badge, stats), highlights cards, courses preview, testimonials grid, CTA banner, and FAQ accordion.",
+  "frontend/src/pages/About.tsx": "About Us page with hero header, institute introduction with classroom image, Mission & Vision cards, ISO Government Registered credibility section with badge, and CTA.",
+  "frontend/src/pages/Courses.tsx": "Courses page displaying 7 course cards (DCA, ADCA, Tally Prime, Excel, Data Entry, Typing, AI Tools) in a responsive grid with icons, duration, level badges, topics, and enroll buttons.",
+  "frontend/src/pages/Admissions.tsx": "Admissions page with 2026 session hero banner, 20% discount offer section, 4-step admission process cards, and required documents checklist.",
+  "frontend/src/pages/Gallery.tsx": "Gallery page with category filter buttons, responsive image grid with hover overlays and zoom icons, and a lightbox modal for enlarged image viewing.",
+  "frontend/src/pages/Contact.tsx": "Contact page with info cards (address, phone, email, hours), Google Maps embed for Sherghati, contact form with backend integration, success state, and WhatsApp CTA."
+}
